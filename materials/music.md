@@ -9,12 +9,13 @@
 ## Singles
 
 - It Was a Good Day - Ice Cube
+- Scenic World - Beirut
 - This Must Be the Place - The Talking Heads
 - Here Comes the Sun - The Beatles
-- Let it Be - The Beatles
-- Scenic World - Beirut
-- He Doesn't Know Why - Fleet Foxes
-- M79 - Vampire Weekend
-- Harmony Hall - Vampire Weekend
+- In My Life - The Beatles
+- Ottoman - Vampire Weekend
 - Superposition - Young The Giant
+- Mirror Master - Young The Giant
 - Chamallow - Polo & Pan
+- Helplessness Blues - Fleet Foxes
+- Standing In The Middle Of The Field - Cut Copy
